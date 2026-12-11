@@ -1,0 +1,1883 @@
+{
+ "info": [
+  {
+   "run": "run1",
+   "attacked": true,
+   "start": 19,
+   "impact": 43,
+   "first_lateral": 25,
+   "plan": {
+    "t0": 20,
+    "entry_tasks": 4,
+    "timing": 2,
+    "lat_tasks": 2,
+    "try_ssh": true,
+    "max_held": 4,
+    "scan_rate": 3,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "plug_living",
+     "plug_kitchen",
+     "tv"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "tv",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 3,
+   "bot_reports": 3
+  },
+  {
+   "run": "run10",
+   "attacked": true,
+   "start": 32,
+   "impact": 66,
+   "first_lateral": 46,
+   "plan": {
+    "t0": 34,
+    "entry_tasks": 1,
+    "timing": 3,
+    "lat_tasks": 2,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 3,
+    "pps": 100,
+    "held": [
+     "cam_front",
+     "tv",
+     "plug_living",
+     "cam_living",
+     "plug_kitchen"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "cam_living",
+    "tv",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 4,
+   "bot_reports": 3
+  },
+  {
+   "run": "run11",
+   "attacked": true,
+   "start": 28,
+   "impact": 52,
+   "first_lateral": 37,
+   "plan": {
+    "t0": 30,
+    "entry_tasks": 4,
+    "timing": 3,
+    "lat_tasks": 2,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 1,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "doorbell",
+     "plug_living",
+     "plug_kitchen"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 3,
+   "bot_reports": 3
+  },
+  {
+   "run": "run12",
+   "attacked": false
+  },
+  {
+   "run": "run2",
+   "attacked": true,
+   "start": 15,
+   "impact": 45,
+   "first_lateral": 25,
+   "plan": {
+    "t0": 17,
+    "entry_tasks": 1,
+    "timing": 2,
+    "lat_tasks": 2,
+    "try_ssh": false,
+    "max_held": 4,
+    "scan_rate": 3,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "doorbell",
+     "cam_living",
+     "plug_kitchen"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "cam_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 3,
+   "bot_reports": 2
+  },
+  {
+   "run": "run3",
+   "attacked": true,
+   "start": 21,
+   "impact": 45,
+   "first_lateral": 29,
+   "plan": {
+    "t0": 23,
+    "entry_tasks": 4,
+    "timing": 4,
+    "lat_tasks": 1,
+    "try_ssh": true,
+    "max_held": 4,
+    "scan_rate": 6,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "tv",
+     "doorbell",
+     "plug_living",
+     "plug_kitchen",
+     "cam_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "cam_living",
+    "tv",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 3,
+   "bot_reports": 5
+  },
+  {
+   "run": "run4",
+   "attacked": true,
+   "start": 21,
+   "impact": 52,
+   "first_lateral": 30,
+   "plan": {
+    "t0": 23,
+    "entry_tasks": 2,
+    "timing": 2,
+    "lat_tasks": 4,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 1,
+    "pps": 50,
+    "held": [
+     "cam_front",
+     "tv",
+     "plug_kitchen",
+     "doorbell"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "tv",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 2,
+   "bot_reports": 1
+  },
+  {
+   "run": "run5",
+   "attacked": true,
+   "start": 33,
+   "impact": 58,
+   "first_lateral": 41,
+   "plan": {
+    "t0": 35,
+    "entry_tasks": 2,
+    "timing": 4,
+    "lat_tasks": 2,
+    "try_ssh": false,
+    "max_held": 3,
+    "scan_rate": 3,
+    "pps": 50,
+    "held": [
+     "cam_front",
+     "plug_living",
+     "doorbell",
+     "cam_living",
+     "plug_kitchen"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "cam_living",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 2,
+   "bot_reports": 5
+  },
+  {
+   "run": "run6",
+   "attacked": false
+  },
+  {
+   "run": "run7",
+   "attacked": true,
+   "start": 24,
+   "impact": 43,
+   "first_lateral": 30,
+   "plan": {
+    "t0": 26,
+    "entry_tasks": 1,
+    "timing": 3,
+    "lat_tasks": 4,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 3,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "plug_kitchen",
+     "tv"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "tv",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 2,
+   "bot_reports": 2
+  },
+  {
+   "run": "run8",
+   "attacked": true,
+   "start": 21,
+   "impact": 63,
+   "first_lateral": 42,
+   "plan": {
+    "t0": 23,
+    "entry_tasks": 2,
+    "timing": 3,
+    "lat_tasks": 1,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 1,
+    "pps": 50,
+    "held": [
+     "cam_front",
+     "plug_living",
+     "cam_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "cam_living",
+    "plug_living"
+   ],
+   "lateral_attempts": 5,
+   "bot_reports": 0
+  },
+  {
+   "run": "run9",
+   "attacked": true,
+   "start": 28,
+   "impact": 51,
+   "first_lateral": 35,
+   "plan": {
+    "t0": 30,
+    "entry_tasks": 4,
+    "timing": 3,
+    "lat_tasks": 2,
+    "try_ssh": true,
+    "max_held": 3,
+    "scan_rate": 3,
+    "pps": 200,
+    "held": [
+     "cam_front",
+     "plug_living",
+     "plug_kitchen",
+     "doorbell",
+     "cam_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "cam_living",
+    "plug_living",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 3,
+   "bot_reports": 4
+  }
+ ],
+ "windows": {
+  "win_s": 60,
+  "calibration": 96,
+  "deployment": 144
+ },
+ "Isolated z-score": {
+  "benign_windows": 530,
+  "device_auc": 0.9679185831847054,
+  "held_auc": 0.8608214472799234,
+  "home_auc": 0.7259717453617665,
+  "strict": {
+   "threshold": 9.2727170990008,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 19,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.12
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.13392857142857142
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.3017241379310345
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.09302325581395349
+    },
+    {
+     "run": "run3",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.17073170731707318
+    },
+    {
+     "run": "run4",
+     "first": 21,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.11382113821138211
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11711711711711711
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10833333333333334
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0975609756097561
+    },
+    {
+     "run": "run9",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.14655172413793102
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 1.0,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 8.599391479282136,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 19,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.12
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15178571428571427
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.31896551724137934
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10852713178294573
+    },
+    {
+     "run": "run3",
+     "first": 21,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.23577235772357724
+    },
+    {
+     "run": "run4",
+     "first": 21,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.11382113821138211
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11711711711711711
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10833333333333334
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0975609756097561
+    },
+    {
+     "run": "run9",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15517241379310345
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 1.0,
+   "fa": 0.009433962264150943
+  }
+ },
+ "Isolated + CUSUM": {
+  "benign_windows": 530,
+  "device_auc": 0.9678815565776985,
+  "held_auc": 0.9958036707452725,
+  "home_auc": 0.9424103064856522,
+  "strict": {
+   "threshold": 173.36457242946454,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 44,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.8
+    },
+    {
+     "run": "run10",
+     "first": 67,
+     "delay_min": 35,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6875
+    },
+    {
+     "run": "run11",
+     "first": 54,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7758620689655172
+    },
+    {
+     "run": "run2",
+     "first": 46,
+     "delay_min": 31,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7596899224806202
+    },
+    {
+     "run": "run3",
+     "first": 46,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7967479674796748
+    },
+    {
+     "run": "run4",
+     "first": 54,
+     "delay_min": 33,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7317073170731707
+    },
+    {
+     "run": "run5",
+     "first": 61,
+     "delay_min": 28,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7477477477477478
+    },
+    {
+     "run": "run7",
+     "first": 44,
+     "delay_min": 20,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.8333333333333334
+    },
+    {
+     "run": "run8",
+     "first": 66,
+     "delay_min": 45,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6341463414634146
+    },
+    {
+     "run": "run9",
+     "first": 52,
+     "delay_min": 24,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7931034482758621
+    }
+   ],
+   "early": 0.0,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 169.42381335602718,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 44,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.8
+    },
+    {
+     "run": "run10",
+     "first": 67,
+     "delay_min": 35,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6875
+    },
+    {
+     "run": "run11",
+     "first": 54,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7758620689655172
+    },
+    {
+     "run": "run2",
+     "first": 46,
+     "delay_min": 31,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7596899224806202
+    },
+    {
+     "run": "run3",
+     "first": 46,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7967479674796748
+    },
+    {
+     "run": "run4",
+     "first": 54,
+     "delay_min": 33,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7317073170731707
+    },
+    {
+     "run": "run5",
+     "first": 61,
+     "delay_min": 28,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7477477477477478
+    },
+    {
+     "run": "run7",
+     "first": 44,
+     "delay_min": 20,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.8333333333333334
+    },
+    {
+     "run": "run8",
+     "first": 66,
+     "delay_min": 45,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6341463414634146
+    },
+    {
+     "run": "run9",
+     "first": 52,
+     "delay_min": 24,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7931034482758621
+    }
+   ],
+   "early": 0.0,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.009433962264150943
+  }
+ },
+ "GSP high-pass": {
+  "benign_windows": 530,
+  "device_auc": 0.9575693857755249,
+  "held_auc": 0.8524391119331557,
+  "home_auc": 0.7223595930324125,
+  "strict": {
+   "threshold": 23.563756525256306,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 24,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.096
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10714285714285714
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.06896551724137931
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.06976744186046512
+    },
+    {
+     "run": "run3",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.08130081300813008
+    },
+    {
+     "run": "run4",
+     "first": 29,
+     "delay_min": 8,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0975609756097561
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.07207207207207207
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.1
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.08943089430894309
+    },
+    {
+     "run": "run9",
+     "first": 33,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.09482758620689655
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 0.1,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 15.300021429331794,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 19,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 0.136
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15178571428571427
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.1896551724137931
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11627906976744186
+    },
+    {
+     "run": "run3",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.13821138211382114
+    },
+    {
+     "run": "run4",
+     "first": 29,
+     "delay_min": 8,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.12195121951219512
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11711711711711711
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.13333333333333333
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11382113821138211
+    },
+    {
+     "run": "run9",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.1724137931034483
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 0.2,
+   "fa": 0.009433962264150943
+  }
+ },
+ "GSP + CUSUM": {
+  "benign_windows": 530,
+  "device_auc": 0.973763259175819,
+  "held_auc": 0.9910616447215252,
+  "home_auc": 0.9572148549469242,
+  "strict": {
+   "threshold": 117.96113620286424,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 37,
+     "delay_min": 18,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.856
+    },
+    {
+     "run": "run10",
+     "first": 61,
+     "delay_min": 29,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.7410714285714286
+    },
+    {
+     "run": "run11",
+     "first": 42,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.8706896551724138
+    },
+    {
+     "run": "run2",
+     "first": 40,
+     "delay_min": 25,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.8062015503875969
+    },
+    {
+     "run": "run3",
+     "first": 43,
+     "delay_min": 22,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.8211382113821138
+    },
+    {
+     "run": "run4",
+     "first": 48,
+     "delay_min": 27,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.7804878048780488
+    },
+    {
+     "run": "run5",
+     "first": 58,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7747747747747747
+    },
+    {
+     "run": "run7",
+     "first": 37,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.8916666666666667
+    },
+    {
+     "run": "run8",
+     "first": 63,
+     "delay_min": 42,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6585365853658537
+    },
+    {
+     "run": "run9",
+     "first": 41,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.8879310344827587
+    }
+   ],
+   "early": 0.8,
+   "before_lateral": 0.0,
+   "localised": 0.9,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 116.35615424184252,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 37,
+     "delay_min": 18,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.856
+    },
+    {
+     "run": "run10",
+     "first": 61,
+     "delay_min": 29,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.7410714285714286
+    },
+    {
+     "run": "run11",
+     "first": 42,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.8706896551724138
+    },
+    {
+     "run": "run2",
+     "first": 40,
+     "delay_min": 25,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.8062015503875969
+    },
+    {
+     "run": "run3",
+     "first": 43,
+     "delay_min": 22,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.8211382113821138
+    },
+    {
+     "run": "run4",
+     "first": 48,
+     "delay_min": 27,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.7804878048780488
+    },
+    {
+     "run": "run5",
+     "first": 58,
+     "delay_min": 25,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7747747747747747
+    },
+    {
+     "run": "run7",
+     "first": 37,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.8916666666666667
+    },
+    {
+     "run": "run8",
+     "first": 63,
+     "delay_min": 42,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6585365853658537
+    },
+    {
+     "run": "run9",
+     "first": 40,
+     "delay_min": 12,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.896551724137931
+    }
+   ],
+   "early": 0.8,
+   "before_lateral": 0.0,
+   "localised": 0.9,
+   "fa": 0.009433962264150943
+  }
+ },
+ "SkillTrace": {
+  "benign_windows": 530,
+  "device_auc": 0.8883481961262868,
+  "held_auc": 0.6683629258607755,
+  "home_auc": 0.7479352379752418,
+  "strict": {
+   "threshold": 8.395086291348616,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 24,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "printer",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.12
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.14285714285714285
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.09482758620689655
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.08527131782945736
+    },
+    {
+     "run": "run3",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10569105691056911
+    },
+    {
+     "run": "run4",
+     "first": 29,
+     "delay_min": 8,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11382113821138211
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.09009009009009009
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11666666666666667
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11382113821138211
+    },
+    {
+     "run": "run9",
+     "first": 33,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.14655172413793102
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 0.1,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 5.997173048838073,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 24,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "printer",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.12
+    },
+    {
+     "run": "run10",
+     "first": 36,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15178571428571427
+    },
+    {
+     "run": "run11",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.12931034482758622
+    },
+    {
+     "run": "run2",
+     "first": 22,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.10852713178294573
+    },
+    {
+     "run": "run3",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.13821138211382114
+    },
+    {
+     "run": "run4",
+     "first": 29,
+     "delay_min": 8,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15447154471544716
+    },
+    {
+     "run": "run5",
+     "first": 38,
+     "delay_min": 5,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0990990990990991
+    },
+    {
+     "run": "run7",
+     "first": 27,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.11666666666666667
+    },
+    {
+     "run": "run8",
+     "first": 25,
+     "delay_min": 4,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.21951219512195122
+    },
+    {
+     "run": "run9",
+     "first": 31,
+     "delay_min": 3,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "tv",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.15517241379310345
+    }
+   ],
+   "early": 1.0,
+   "before_lateral": 1.0,
+   "localised": 0.0,
+   "fa": 0.009433962264150943
+  },
+  "stage_acc": 0.07011686143572621,
+  "stage_confusion": {
+   "entry": {
+    "benign": 16,
+    "entry": 1,
+    "recon": 9,
+    "lateral": 0,
+    "c2": 3,
+    "impact": 0
+   },
+   "recon": {
+    "benign": 17,
+    "entry": 14,
+    "recon": 7,
+    "lateral": 1,
+    "c2": 0,
+    "impact": 3
+   },
+   "lateral": {
+    "benign": 13,
+    "entry": 34,
+    "recon": 30,
+    "lateral": 10,
+    "c2": 0,
+    "impact": 48
+   },
+   "c2": {
+    "benign": 15,
+    "entry": 6,
+    "recon": 45,
+    "lateral": 0,
+    "c2": 0,
+    "impact": 4
+   },
+   "impact": {
+    "benign": 412,
+    "entry": 10,
+    "recon": 306,
+    "lateral": 37,
+    "c2": 91,
+    "impact": 66
+   }
+  }
+ },
+ "ST-MLP (z)": {
+  "benign_windows": 530,
+  "device_auc": 0.8289535550757742,
+  "held_auc": 0.6907912538479447,
+  "home_auc": 0.7830629665795193,
+  "strict": {
+   "threshold": 5.96297553169621,
+   "runs": [
+    {
+     "run": "run1",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run10",
+     "first": 66,
+     "delay_min": 34,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.026785714285714284
+    },
+    {
+     "run": "run11",
+     "first": 39,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.22413793103448276
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 45,
+     "delay_min": 24,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.04065040650406504
+    },
+    {
+     "run": "run4",
+     "first": 54,
+     "delay_min": 33,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.008130081300813009
+    },
+    {
+     "run": "run5",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run7",
+     "first": 40,
+     "delay_min": 16,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.03333333333333333
+    },
+    {
+     "run": "run8",
+     "first": 64,
+     "delay_min": 43,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.032520325203252036
+    },
+    {
+     "run": "run9",
+     "first": 46,
+     "delay_min": 18,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.04310344827586207
+    }
+   ],
+   "early": 0.3,
+   "before_lateral": 0.0,
+   "localised": 0.5714285714285714,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 5.657205751810091,
+   "runs": [
+    {
+     "run": "run1",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run10",
+     "first": 66,
+     "delay_min": 34,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.026785714285714284
+    },
+    {
+     "run": "run11",
+     "first": 39,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.6379310344827587
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 45,
+     "delay_min": 24,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.08130081300813008
+    },
+    {
+     "run": "run4",
+     "first": 53,
+     "delay_min": 32,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "tv",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.016260162601626018
+    },
+    {
+     "run": "run5",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run7",
+     "first": 37,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "lateral",
+     "alarm_share_after": 0.15833333333333333
+    },
+    {
+     "run": "run8",
+     "first": 64,
+     "delay_min": 43,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.032520325203252036
+    },
+    {
+     "run": "run9",
+     "first": 40,
+     "delay_min": 12,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.10344827586206896
+    }
+   ],
+   "early": 0.3,
+   "before_lateral": 0.0,
+   "localised": 0.5714285714285714,
+   "fa": 0.009433962264150943
+  },
+  "stage_acc": 0.049248747913188645,
+  "stage_confusion": {
+   "entry": {
+    "benign": 1,
+    "entry": 1,
+    "recon": 27,
+    "lateral": 0,
+    "c2": 0,
+    "impact": 0
+   },
+   "recon": {
+    "benign": 2,
+    "entry": 2,
+    "recon": 34,
+    "lateral": 4,
+    "c2": 0,
+    "impact": 0
+   },
+   "lateral": {
+    "benign": 0,
+    "entry": 24,
+    "recon": 92,
+    "lateral": 18,
+    "c2": 0,
+    "impact": 1
+   },
+   "c2": {
+    "benign": 1,
+    "entry": 5,
+    "recon": 60,
+    "lateral": 4,
+    "c2": 0,
+    "impact": 0
+   },
+   "impact": {
+    "benign": 0,
+    "entry": 7,
+    "recon": 868,
+    "lateral": 41,
+    "c2": 0,
+    "impact": 6
+   }
+  }
+ }
+}

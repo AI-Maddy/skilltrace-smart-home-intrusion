@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/parts/
+logs/
+build/
+featx
+c/mcu/skilltrace_data.h
+*.pcap

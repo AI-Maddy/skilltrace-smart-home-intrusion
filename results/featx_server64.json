@@ -1,0 +1,15 @@
+{
+ "machine": "x86_64",
+ "state_bytes_per_device": 2616,
+ "cases": [
+  {"devices": 1, "packets_per_s": 1, "ns_per_packet": 11.6, "window_close_ms": 0.0010, "cpu_share": 0.000000},
+  {"devices": 1, "packets_per_s": 10, "ns_per_packet": 11.3, "window_close_ms": 0.0010, "cpu_share": 0.000000},
+  {"devices": 1, "packets_per_s": 100, "ns_per_packet": 13.0, "window_close_ms": 0.0016, "cpu_share": 0.000001},
+  {"devices": 12, "packets_per_s": 10, "ns_per_packet": 6.1, "window_close_ms": 0.0056, "cpu_share": 0.000000},
+  {"devices": 12, "packets_per_s": 100, "ns_per_packet": 6.8, "window_close_ms": 0.0054, "cpu_share": 0.000001},
+  {"devices": 12, "packets_per_s": 1000, "ns_per_packet": 6.2, "window_close_ms": 0.0061, "cpu_share": 0.000006},
+  {"devices": 40, "packets_per_s": 10, "ns_per_packet": 8.4, "window_close_ms": 0.0572, "cpu_share": 0.000000},
+  {"devices": 40, "packets_per_s": 100, "ns_per_packet": 6.5, "window_close_ms": 0.0136, "cpu_share": 0.000001},
+  {"devices": 40, "packets_per_s": 1000, "ns_per_packet": 6.3, "window_close_ms": 0.0131, "cpu_share": 0.000006}
+ ]
+}
