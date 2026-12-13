@@ -1,0 +1,84 @@
+{
+ "machine": "x86_64",
+ "bits": "64bit",
+ "numpy": "2.5.3",
+ "end_device": {
+  "zscore_ms": 0.0015717937500880907,
+  "model_ms": 0.0597527250000951,
+  "state_floats": 48,
+  "macs": {
+   "zscore": 12,
+   "gsp_residual": 0,
+   "device_layers": 5184,
+   "graph_propagation": 0,
+   "device_gru": 13824,
+   "device_heads": 192,
+   "total": 19212
+  },
+  "weights_kb_float32": 76.8828125,
+  "total_ms": 0.06132451875018319
+ },
+ "hub_12": {
+  "zscore_ms": 0.0025996812503592537,
+  "gsp_residual_ms": 0.00999329374948843,
+  "skilltrace_ms": 0.17625720625034091,
+  "macs": {
+   "zscore": 144,
+   "gsp_residual": 864,
+   "device_layers": 69120,
+   "graph_propagation": 13824,
+   "device_gru": 165888,
+   "device_heads": 2304,
+   "home_gru_heads": 21312,
+   "total": 273456
+  },
+  "macs_sparse_graph": 270384,
+  "edges": 100,
+  "state_floats": 624,
+  "total_ms": 0.1888501812501886
+ },
+ "hub_28": {
+  "zscore_ms": 0.0013557062501945438,
+  "gsp_residual_ms": 0.0063843500001326,
+  "skilltrace_ms": 0.20298247499965782,
+  "macs": {
+   "zscore": 336,
+   "gsp_residual": 4704,
+   "device_layers": 161280,
+   "graph_propagation": 75264,
+   "device_gru": 387072,
+   "device_heads": 5376,
+   "home_gru_heads": 21312,
+   "total": 655344
+  },
+  "macs_sparse_graph": 623856,
+  "edges": 428,
+  "state_floats": 1392,
+  "total_ms": 0.21072253124998497
+ },
+ "hub_40": {
+  "zscore_ms": 0.0017614437503254976,
+  "gsp_residual_ms": 0.005869212499476361,
+  "skilltrace_ms": 0.22306285000013304,
+  "macs": {
+   "zscore": 480,
+   "gsp_residual": 9600,
+   "device_layers": 230400,
+   "graph_propagation": 153600,
+   "device_gru": 552960,
+   "device_heads": 7680,
+   "home_gru_heads": 21312,
+   "total": 976032
+  },
+  "macs_sparse_graph": 895392,
+  "edges": 720,
+  "state_floats": 1968,
+  "total_ms": 0.2306935062499349
+ },
+ "weights_kb_float32": {
+  "skilltrace": 163.5546875,
+  "per_device_model": 161.3046875
+ },
+ "peak_rss_mb": 43.55078125,
+ "host": "server64"
+}

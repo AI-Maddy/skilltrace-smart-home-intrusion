@@ -1,0 +1,72 @@
+{
+ "info": {
+  "devices": 19,
+  "windows": 118,
+  "calibration": 50,
+  "benign_test": 24,
+  "attack_windows": 44,
+  "attack_start_window": 74,
+  "edges": 29,
+  "packets_note": "featx counts IPv4 frames from local senders"
+ },
+ "Isolated z-score": {
+  "home_auc": 1.0,
+  "device_auc": 0.9987290669856459,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.107",
+  "top_is_attack": true,
+  "alarm_share": 1.0,
+  "top_share": 1.0
+ },
+ "Isolated + CUSUM": {
+  "home_auc": 1.0,
+  "device_auc": 0.9933462918660287,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.122",
+  "top_is_attack": false,
+  "alarm_share": 1.0,
+  "top_share": 0.9772727272727273
+ },
+ "GSP high-pass": {
+  "home_auc": 1.0,
+  "device_auc": 0.9995514354066986,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.107",
+  "top_is_attack": true,
+  "alarm_share": 1.0,
+  "top_share": 1.0
+ },
+ "GSP + CUSUM": {
+  "home_auc": 1.0,
+  "device_auc": 0.996561004784689,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.107",
+  "top_is_attack": true,
+  "alarm_share": 1.0,
+  "top_share": 1.0
+ },
+ "SkillTrace": {
+  "home_auc": 1.0,
+  "device_auc": 0.9280552232854864,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.107",
+  "top_is_attack": true,
+  "alarm_share": 1.0,
+  "top_share": 1.0
+ },
+ "ST-MLP (z)": {
+  "home_auc": 1.0,
+  "device_auc": 0.9555173444976076,
+  "detected": true,
+  "delay_min": 0,
+  "top_device": "192.168.2.107",
+  "top_is_attack": true,
+  "alarm_share": 1.0,
+  "top_share": 1.0
+ }
+}

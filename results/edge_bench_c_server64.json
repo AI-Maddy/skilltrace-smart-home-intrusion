@@ -1,0 +1,27 @@
+{
+ "host": "server64",
+ "machine": "x86_64",
+ "impl": "C float32, 64-bit build",
+ "end_device": {
+  "zscore_ms": 2e-05,
+  "model_ms": 0.01106,
+  "total_ms": 0.01107
+ },
+ "hub_12": {
+  "features_ms": 0.00064,
+  "skilltrace_ms": 0.21722,
+  "total_ms": 0.21786
+ },
+ "hub_28": {
+  "features_ms": 0.00245,
+  "skilltrace_ms": 0.35869,
+  "total_ms": 0.36113
+ },
+ "hub_40": {
+  "features_ms": 0.00477,
+  "skilltrace_ms": 0.59321,
+  "total_ms": 0.59798
+ },
+ "peak_rss_kb": 1692,
+ "bits": "64bit"
+}

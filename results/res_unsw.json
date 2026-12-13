@@ -1,0 +1,948 @@
+{
+ "info": {
+  "devices": 21,
+  "victims": 5,
+  "days": {
+   "calibration": [
+    "18-05-28",
+    "18-05-29",
+    "18-05-30",
+    "18-05-31"
+   ],
+   "attack": [
+    "18-06-01",
+    "18-06-02",
+    "18-06-03",
+    "18-06-04",
+    "18-06-05",
+    "18-06-06"
+   ],
+   "benign": [
+    "18-06-09",
+    "18-06-10",
+    "18-06-11",
+    "18-06-12",
+    "18-06-13",
+    "18-06-14",
+    "18-06-15",
+    "18-06-16",
+    "18-06-17",
+    "18-06-18",
+    "18-06-19"
+   ]
+  },
+  "cal_windows": 167,
+  "attack_day_windows": 276,
+  "benign_windows": 517,
+  "attacked_windows": 114,
+  "incidents": 149,
+  "attacks": 150,
+  "victim_attacks": 149,
+  "incidents_by_rate": {
+   "1": 50,
+   "10": 49,
+   "100": 50
+  },
+  "edges": 22
+ },
+ "frozen": {
+  "Isolated z-score": {
+   "home_auc": 0.6511927788523533,
+   "device_auc": 0.8451894834873558,
+   "det_strict": 0.020134228187919462,
+   "det_strict_rate1": 0.02,
+   "det_strict_rate10": 0.02040816326530612,
+   "det_strict_rate100": 0.02,
+   "victim_strict": 0.020134228187919462,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.0,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.0,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.0,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 1,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 2.0
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.053691275167785234,
+   "det_main_rate1": 0.02,
+   "det_main_rate10": 0.08163265306122448,
+   "det_main_rate100": 0.06,
+   "victim_main": 0.040268456375838924,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.0,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.0,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.0,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 1,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 11.0
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 2,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 2.0
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 1,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 5.5
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  },
+  "Isolated + CUSUM": {
+   "home_auc": 0.0,
+   "device_auc": 0.6318714891931413,
+   "det_strict": 0.0,
+   "det_strict_rate1": 0.0,
+   "det_strict_rate10": 0.0,
+   "det_strict_rate100": 0.0,
+   "victim_strict": 0.0,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.0,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.0,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.0,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.0,
+   "det_main_rate1": 0.0,
+   "det_main_rate10": 0.0,
+   "det_main_rate100": 0.0,
+   "victim_main": 0.0,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.0,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.0,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.0,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  },
+  "GSP high-pass": {
+   "home_auc": 0.5409922291221283,
+   "device_auc": 0.7186646848724446,
+   "det_strict": 0.1476510067114094,
+   "det_strict_rate1": 0.06,
+   "det_strict_rate10": 0.16326530612244897,
+   "det_strict_rate100": 0.22,
+   "victim_strict": 0.087248322147651,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.037037037037037035,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.014625642813562278,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.025978037062457097,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 3,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 12.0
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 4,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 0.0
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 8,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": true,
+     "onset_h": 5.0
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 2,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 7.0
+    }
+   ],
+   "det_main": 0.2684563758389262,
+   "det_main_rate1": 0.2,
+   "det_main_rate10": 0.30612244897959184,
+   "det_main_rate100": 0.3,
+   "victim_main": 0.1476510067114094,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.037037037037037035,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.014625642813562278,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.025978037062457097,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 4,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 11.5
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 10,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 0.0
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 2,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 2.0
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 8,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": true,
+     "onset_h": 5.0
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 2,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 7.0
+    }
+   ]
+  },
+  "GSP + CUSUM": {
+   "home_auc": 0.0,
+   "device_auc": 0.3714461499192413,
+   "det_strict": 0.0,
+   "det_strict_rate1": 0.0,
+   "det_strict_rate10": 0.0,
+   "det_strict_rate100": 0.0,
+   "victim_strict": 0.0,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.0,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.0,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.0,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.0,
+   "det_main_rate1": 0.0,
+   "det_main_rate10": 0.0,
+   "det_main_rate100": 0.0,
+   "victim_main": 0.0,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.0,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.0,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.0,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  }
+ },
+ "daily": {
+  "Isolated z-score": {
+   "home_auc": 0.7330245342563372,
+   "device_auc": 0.8974933192705408,
+   "det_strict": 0.0,
+   "det_strict_rate1": 0.0,
+   "det_strict_rate10": 0.0,
+   "det_strict_rate100": 0.0,
+   "victim_strict": 0.0,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.0,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.0,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.0,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.04697986577181208,
+   "det_main_rate1": 0.0,
+   "det_main_rate10": 0.04081632653061224,
+   "det_main_rate100": 0.1,
+   "victim_main": 0.020134228187919462,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.006172839506172839,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.2170022371364653,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.40425531914893614,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 4,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": true,
+     "onset_h": 12.0
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  },
+  "Isolated + CUSUM": {
+   "home_auc": 0.7505514269232074,
+   "device_auc": 0.8362346872985171,
+   "det_strict": 0.0,
+   "det_strict_rate1": 0.0,
+   "det_strict_rate10": 0.0,
+   "det_strict_rate100": 0.0,
+   "victim_strict": 0.0,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.0,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.0,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.0,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.0,
+   "det_main_rate1": 0.0,
+   "det_main_rate10": 0.0,
+   "det_main_rate100": 0.0,
+   "victim_main": 0.0,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.0,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.0,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.0,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  },
+  "GSP high-pass": {
+   "home_auc": 0.8164511859920595,
+   "device_auc": 0.9012058724198899,
+   "det_strict": 0.040268456375838924,
+   "det_strict_rate1": 0.0,
+   "det_strict_rate10": 0.04081632653061224,
+   "det_strict_rate100": 0.08,
+   "victim_strict": 0.020134228187919462,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.037037037037037035,
+   "gateway_share_strict": 0.0,
+   "placebo_any_strict": 0.014625642813562278,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.025978037062457097,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 2,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 12.0
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 6,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": true,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.0738255033557047,
+   "det_main_rate1": 0.06,
+   "det_main_rate10": 0.08163265306122448,
+   "det_main_rate100": 0.08,
+   "victim_main": 0.026845637583892617,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.037037037037037035,
+   "gateway_share_main": 0.0,
+   "placebo_any_main": 0.014625642813562278,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.025978037062457097,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 4,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 11.5
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 6,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": true,
+     "onset_h": null
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  },
+  "GSP + CUSUM": {
+   "home_auc": 0.8835556008008416,
+   "device_auc": 0.901065003693289,
+   "det_strict": 0.24161073825503357,
+   "det_strict_rate1": 0.24,
+   "det_strict_rate10": 0.22448979591836735,
+   "det_strict_rate100": 0.26,
+   "victim_strict": 0.013422818791946308,
+   "fa_strict": 0.0,
+   "fa_attackday_strict": 0.09259259259259259,
+   "gateway_share_strict": 0.6944444444444444,
+   "placebo_any_strict": 0.3324936808158284,
+   "placebo_any_n_strict": 149,
+   "placebo_clean_strict": 0.020761839396019218,
+   "placebo_clean_n_strict": 94,
+   "days_strict": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 6,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 16.5
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 16,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 15.5
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 21,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": true,
+     "onset_h": 0.0
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ],
+   "det_main": 0.2483221476510067,
+   "det_main_rate1": 0.24,
+   "det_main_rate10": 0.24489795918367346,
+   "det_main_rate100": 0.26,
+   "victim_main": 0.013422818791946308,
+   "fa_main": 0.009671179883945842,
+   "fa_attackday_main": 0.09259259259259259,
+   "gateway_share_main": 0.7027027027027027,
+   "placebo_any_main": 0.3324936808158284,
+   "placebo_any_n_main": 149,
+   "placebo_clean_main": 0.020761839396019218,
+   "placebo_clean_n_main": 94,
+   "days_main": [
+    {
+     "day": 17683,
+     "attacked_windows": 38,
+     "alarm_windows": 6,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 16.5
+    },
+    {
+     "day": 17684,
+     "attacked_windows": 39,
+     "alarm_windows": 17,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": false,
+     "onset_h": 15.0
+    },
+    {
+     "day": 17685,
+     "attacked_windows": 7,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    },
+    {
+     "day": 17687,
+     "attacked_windows": 12,
+     "alarm_windows": 21,
+     "alarm_in_attack": true,
+     "alarm_before_first_attack": true,
+     "onset_h": 0.0
+    },
+    {
+     "day": 17688,
+     "attacked_windows": 18,
+     "alarm_windows": 0,
+     "alarm_in_attack": false,
+     "alarm_before_first_attack": false,
+     "onset_h": null
+    }
+   ]
+  }
+ }
+}

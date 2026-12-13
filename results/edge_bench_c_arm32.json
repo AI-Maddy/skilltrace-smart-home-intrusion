@@ -1,0 +1,173 @@
+{
+ "host": "arm32",
+ "machine": "cortex-m7",
+ "core": "32-bit ARM Cortex-M7",
+ "impl": "C float32, bare-metal firmware task",
+ "bits": "32bit",
+ "label": "ARM32",
+ "ram_kb": 70.34375,
+ "end_device": {
+  "features_ms": 0.0057725,
+  "total_ms": 2.955385,
+  "model_ms": 2.9496125
+ },
+ "hub_12": {
+  "features_ms": 0.18316375,
+  "total_ms": 41.074095,
+  "skilltrace_ms": 40.89093125
+ },
+ "hub_28": {
+  "features_ms": 0.73127375,
+  "total_ms": 96.91523625,
+  "skilltrace_ms": 96.1839625
+ },
+ "hub_40": {
+  "features_ms": 1.4155325,
+  "total_ms": 142.93546375000003,
+  "skilltrace_ms": 141.51993125
+ },
+ "check_max_normalised_diff": 9.38e-07,
+ "repetitions": [
+  {
+   "n": 1,
+   "rep": 0,
+   "windows": 160,
+   "feature_cycles_per_window": 868,
+   "total_cycles_per_window": 473094
+  },
+  {
+   "n": 1,
+   "rep": 1,
+   "windows": 160,
+   "feature_cycles_per_window": 910,
+   "total_cycles_per_window": 471675
+  },
+  {
+   "n": 1,
+   "rep": 2,
+   "windows": 160,
+   "feature_cycles_per_window": 978,
+   "total_cycles_per_window": 472916
+  },
+  {
+   "n": 1,
+   "rep": 3,
+   "windows": 160,
+   "feature_cycles_per_window": 953,
+   "total_cycles_per_window": 473843
+  },
+  {
+   "n": 1,
+   "rep": 4,
+   "windows": 160,
+   "feature_cycles_per_window": 909,
+   "total_cycles_per_window": 470995
+  },
+  {
+   "n": 12,
+   "rep": 0,
+   "windows": 160,
+   "feature_cycles_per_window": 29274,
+   "total_cycles_per_window": 6572500
+  },
+  {
+   "n": 12,
+   "rep": 1,
+   "windows": 160,
+   "feature_cycles_per_window": 29219,
+   "total_cycles_per_window": 6571768
+  },
+  {
+   "n": 12,
+   "rep": 2,
+   "windows": 160,
+   "feature_cycles_per_window": 29272,
+   "total_cycles_per_window": 6571362
+  },
+  {
+   "n": 12,
+   "rep": 3,
+   "windows": 160,
+   "feature_cycles_per_window": 29321,
+   "total_cycles_per_window": 6570432
+  },
+  {
+   "n": 12,
+   "rep": 4,
+   "windows": 160,
+   "feature_cycles_per_window": 29445,
+   "total_cycles_per_window": 6572260
+  },
+  {
+   "n": 28,
+   "rep": 0,
+   "windows": 160,
+   "feature_cycles_per_window": 116827,
+   "total_cycles_per_window": 15506261
+  },
+  {
+   "n": 28,
+   "rep": 1,
+   "windows": 160,
+   "feature_cycles_per_window": 116998,
+   "total_cycles_per_window": 15507860
+  },
+  {
+   "n": 28,
+   "rep": 2,
+   "windows": 160,
+   "feature_cycles_per_window": 116871,
+   "total_cycles_per_window": 15506576
+  },
+  {
+   "n": 28,
+   "rep": 3,
+   "windows": 160,
+   "feature_cycles_per_window": 117157,
+   "total_cycles_per_window": 15506160
+  },
+  {
+   "n": 28,
+   "rep": 4,
+   "windows": 160,
+   "feature_cycles_per_window": 117166,
+   "total_cycles_per_window": 15504429
+  },
+  {
+   "n": 40,
+   "rep": 0,
+   "windows": 160,
+   "feature_cycles_per_window": 226450,
+   "total_cycles_per_window": 22872735
+  },
+  {
+   "n": 40,
+   "rep": 1,
+   "windows": 160,
+   "feature_cycles_per_window": 226014,
+   "total_cycles_per_window": 22870157
+  },
+  {
+   "n": 40,
+   "rep": 2,
+   "windows": 160,
+   "feature_cycles_per_window": 226514,
+   "total_cycles_per_window": 22869566
+  },
+  {
+   "n": 40,
+   "rep": 3,
+   "windows": 160,
+   "feature_cycles_per_window": 226902,
+   "total_cycles_per_window": 22868034
+  },
+  {
+   "n": 40,
+   "rep": 4,
+   "windows": 160,
+   "feature_cycles_per_window": 226546,
+   "total_cycles_per_window": 22869735
+  }
+ ],
+ "timing_note": "DWT cycles per window: the firmware sums the cycle counts of the 160 windows of a repetition and prints the sum divided by 160 (c/mcu/skilltrace_mcu.c). Per-window ms = cycles per window / core clock * 1000, median over the 5 repetitions. Counts include interrupt time; the yield between windows is excluded."
+}

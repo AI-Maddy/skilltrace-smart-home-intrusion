@@ -1,0 +1,94 @@
+{
+ "testbed_feat": {
+  "label-free": {
+   "hub only": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   },
+   "device only (hub lost)": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   },
+   "hub, 30% reports lost": {
+    "early": 9,
+    "before_lateral": 5,
+    "runs": 10
+   },
+   "split, 30% reports lost": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   }
+  },
+  "supervised": {
+   "hub only": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   },
+   "device only (hub lost)": {
+    "early": 3,
+    "before_lateral": 0,
+    "runs": 10
+   },
+   "hub, 30% reports lost": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   },
+   "split, 30% reports lost": {
+    "early": 10,
+    "before_lateral": 10,
+    "runs": 10
+   }
+  }
+ },
+ "testbed_quiet_feat": {
+  "label-free": {
+   "hub only": {
+    "early": 6,
+    "before_lateral": 5,
+    "runs": 10
+   },
+   "device only (hub lost)": {
+    "early": 0,
+    "before_lateral": 0,
+    "runs": 10
+   },
+   "hub, 30% reports lost": {
+    "early": 5,
+    "before_lateral": 5,
+    "runs": 10
+   },
+   "split, 30% reports lost": {
+    "early": 5,
+    "before_lateral": 5,
+    "runs": 10
+   }
+  },
+  "supervised": {
+   "hub only": {
+    "early": 8,
+    "before_lateral": 5,
+    "runs": 10
+   },
+   "device only (hub lost)": {
+    "early": 1,
+    "before_lateral": 0,
+    "runs": 10
+   },
+   "hub, 30% reports lost": {
+    "early": 0,
+    "before_lateral": 0,
+    "runs": 10
+   },
+   "split, 30% reports lost": {
+    "early": 1,
+    "before_lateral": 0,
+    "runs": 10
+   }
+  }
+ }
+}

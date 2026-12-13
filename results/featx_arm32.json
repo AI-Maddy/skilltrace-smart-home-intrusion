@@ -1,0 +1,65 @@
+{
+ "machine": "cortex-m7",
+ "core": "32-bit ARM Cortex-M7",
+ "core_mhz": 160.0,
+ "state_bytes_per_device": 696,
+ "tbl": 64,
+ "impl": "C, firmware task (c/mcu/featx_mcu.c), DWT cycle counter; per packet = (processing batch - replay-only batch) / 20000, interrupts included",
+ "note": "window-close cycles of this run are omitted: the compiler removed unused output stores and part of the close-window work, so they are not the full feature cost",
+ "cases": [
+  {
+   "devices": 1,
+   "packets_per_s": 1,
+   "cycles_per_packet": 1156,
+   "ns_per_packet": 7225.0
+  },
+  {
+   "devices": 1,
+   "packets_per_s": 10,
+   "cycles_per_packet": 1149,
+   "ns_per_packet": 7181.2
+  },
+  {
+   "devices": 1,
+   "packets_per_s": 100,
+   "cycles_per_packet": 1151,
+   "ns_per_packet": 7193.8
+  },
+  {
+   "devices": 12,
+   "packets_per_s": 10,
+   "cycles_per_packet": 1136,
+   "ns_per_packet": 7100.0
+  },
+  {
+   "devices": 12,
+   "packets_per_s": 100,
+   "cycles_per_packet": 1142,
+   "ns_per_packet": 7137.5
+  },
+  {
+   "devices": 12,
+   "packets_per_s": 1000,
+   "cycles_per_packet": 1129,
+   "ns_per_packet": 7056.2
+  },
+  {
+   "devices": 40,
+   "packets_per_s": 10,
+   "cycles_per_packet": 1134,
+   "ns_per_packet": 7087.5
+  },
+  {
+   "devices": 40,
+   "packets_per_s": 100,
+   "cycles_per_packet": 1135,
+   "ns_per_packet": 7093.8
+  },
+  {
+   "devices": 40,
+   "packets_per_s": 1000,
+   "cycles_per_packet": 1134,
+   "ns_per_packet": 7087.5
+  }
+ ]
+}

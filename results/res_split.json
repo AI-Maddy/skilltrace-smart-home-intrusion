@@ -1,0 +1,466 @@
+{
+ "homes": 600,
+ "intrusions": 485,
+ "block_windows": 12,
+ "baseline": {
+  "SkillTrace": {
+   "early": 0.9935897435897436,
+   "lateral": 0.9503105590062112,
+   "n_early": 468,
+   "n_lateral": 483
+  },
+  "ST-MLP (z)": {
+   "early": 0.8888888888888888,
+   "lateral": 0.7494824016563147,
+   "n_early": 468,
+   "n_lateral": 483
+  },
+  "GSP + CUSUM": {
+   "early": 0.6623931623931624,
+   "lateral": 0.6335403726708074,
+   "n_early": 468,
+   "n_lateral": 483
+  },
+  "Isolated + CUSUM": {
+   "early": 0.2841880341880342,
+   "lateral": 0.20910973084886128,
+   "n_early": 468,
+   "n_lateral": 483
+  },
+  "split supervised": {
+   "early": 0.9957264957264957,
+   "lateral": 0.9337474120082816,
+   "n_early": 468,
+   "n_lateral": 483
+  },
+  "split label-free": {
+   "early": 0.6452991452991453,
+   "lateral": 0.6190476190476191,
+   "n_early": 468,
+   "n_lateral": 483
+  }
+ },
+ "outage": {
+  "0.0": {
+   "supervised": {
+    "centralised lost": {
+     "early": 0.9935897435897436,
+     "lateral": 0.9503105590062112,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.9935897435897436,
+     "lateral": 0.9503105590062112,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.9957264957264957,
+     "lateral": 0.9337474120082816,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   },
+   "label-free": {
+    "centralised lost": {
+     "early": 0.6623931623931624,
+     "lateral": 0.6335403726708074,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.6623931623931624,
+     "lateral": 0.6335403726708074,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.6452991452991453,
+     "lateral": 0.6190476190476191,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   }
+  },
+  "0.1": {
+   "supervised": {
+    "centralised lost": {
+     "early": 0.9850427350427351,
+     "lateral": 0.9296066252587992,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.9935897435897436,
+     "lateral": 0.9420289855072463,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.9829059829059829,
+     "lateral": 0.917184265010352,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   },
+   "label-free": {
+    "centralised lost": {
+     "early": 0.6452991452991453,
+     "lateral": 0.6149068322981367,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.6623931623931624,
+     "lateral": 0.6252587991718427,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.6346153846153846,
+     "lateral": 0.6045548654244306,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   }
+  },
+  "0.25": {
+   "supervised": {
+    "centralised lost": {
+     "early": 0.9508547008547008,
+     "lateral": 0.8405797101449275,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.9871794871794872,
+     "lateral": 0.9109730848861284,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.9658119658119658,
+     "lateral": 0.8674948240165632,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   },
+   "label-free": {
+    "centralised lost": {
+     "early": 0.5918803418803419,
+     "lateral": 0.546583850931677,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.6645299145299145,
+     "lateral": 0.6045548654244306,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.6025641025641025,
+     "lateral": 0.5341614906832298,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   }
+  },
+  "0.5": {
+   "supervised": {
+    "centralised lost": {
+     "early": 0.7393162393162394,
+     "lateral": 0.639751552795031,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7515527950310559,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.8782051282051282,
+     "lateral": 0.7763975155279503,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   },
+   "label-free": {
+    "centralised lost": {
+     "early": 0.47863247863247865,
+     "lateral": 0.43478260869565216,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.6346153846153846,
+     "lateral": 0.525879917184265,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.48717948717948717,
+     "lateral": 0.432712215320911,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   }
+  },
+  "1.0": {
+   "supervised": {
+    "centralised lost": {
+     "early": 0.0,
+     "lateral": 0.0,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.0,
+     "lateral": 0.0,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.8888888888888888,
+     "lateral": 0.7494824016563147,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   },
+   "label-free": {
+    "centralised lost": {
+     "early": 0.0,
+     "lateral": 0.0,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "centralised buffered": {
+     "early": 0.0,
+     "lateral": 0.0,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "split": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    },
+    "device only": {
+     "early": 0.2841880341880342,
+     "lateral": 0.20910973084886128,
+     "n_early": 468,
+     "n_lateral": 483
+    }
+   }
+  }
+ },
+ "drop": {
+  "0.0": {
+   "SkillTrace": {
+    "early": 0.9935897435897436,
+    "lateral": 0.9503105590062112,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "GSP + CUSUM": {
+    "early": 0.6623931623931624,
+    "lateral": 0.6335403726708074,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split supervised": {
+    "early": 0.9957264957264957,
+    "lateral": 0.9337474120082816,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split label-free": {
+    "early": 0.6452991452991453,
+    "lateral": 0.6190476190476191,
+    "n_early": 468,
+    "n_lateral": 483
+   }
+  },
+  "0.05": {
+   "SkillTrace": {
+    "early": 0.9401709401709402,
+    "lateral": 0.865424430641822,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "GSP + CUSUM": {
+    "early": 0.6602564102564102,
+    "lateral": 0.6314699792960663,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split supervised": {
+    "early": 0.9209401709401709,
+    "lateral": 0.8178053830227743,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split label-free": {
+    "early": 0.6602564102564102,
+    "lateral": 0.6273291925465838,
+    "n_early": 468,
+    "n_lateral": 483
+   }
+  },
+  "0.1": {
+   "SkillTrace": {
+    "early": 0.8696581196581197,
+    "lateral": 0.7681159420289855,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "GSP + CUSUM": {
+    "early": 0.6517094017094017,
+    "lateral": 0.6211180124223602,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split supervised": {
+    "early": 0.8910256410256411,
+    "lateral": 0.7743271221532091,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split label-free": {
+    "early": 0.6474358974358975,
+    "lateral": 0.6066252587991718,
+    "n_early": 468,
+    "n_lateral": 483
+   }
+  },
+  "0.3": {
+   "SkillTrace": {
+    "early": 0.5085470085470085,
+    "lateral": 0.4492753623188406,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "GSP + CUSUM": {
+    "early": 0.5299145299145299,
+    "lateral": 0.4451345755693582,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split supervised": {
+    "early": 0.8482905982905983,
+    "lateral": 0.7122153209109731,
+    "n_early": 468,
+    "n_lateral": 483
+   },
+   "split label-free": {
+    "early": 0.5299145299145299,
+    "lateral": 0.42857142857142855,
+    "n_early": 468,
+    "n_lateral": 483
+   }
+  }
+ },
+ "uplink": {
+  "bytes_per_device_window": 24,
+  "windows_per_day": 48,
+  "bytes_per_home_day_mean": 22970.88,
+  "bytes_per_home_day_max": 32256,
+  "devices_mean": 19.94,
+  "devices_max": 28
+ },
+ "scaling": {
+  "12": {
+   "ms_per_window": 0.14257799999995768,
+   "calibration_ms": 0.5086950000077195,
+   "macs_dense": 273456,
+   "macs_sparse": 267312,
+   "edges": 68
+  },
+  "40": {
+   "ms_per_window": 0.15649154000129784,
+   "calibration_ms": 1.3597110000773682,
+   "macs_dense": 976032,
+   "macs_sparse": 868320,
+   "edges": 438
+  },
+  "80": {
+   "ms_per_window": 0.27217139999947904,
+   "calibration_ms": 6.861648000040077,
+   "macs_dense": 2257152,
+   "macs_sparse": 1786176,
+   "edges": 1414
+  },
+  "120": {
+   "ms_per_window": 0.303607540001849,
+   "calibration_ms": 12.230133999992177,
+   "macs_dense": 3864672,
+   "macs_sparse": 2770464,
+   "edges": 2882
+  },
+  "200": {
+   "ms_per_window": 0.45737786000017877,
+   "calibration_ms": 27.907253999956083,
+   "macs_dense": 8058912,
+   "macs_sparse": 4965984,
+   "edges": 7582
+  }
+ }
+}
