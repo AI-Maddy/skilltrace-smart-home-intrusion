@@ -25,7 +25,7 @@ traffic telemetry as graph signals. Detection is split by tier:
 | `unsw_fetch.sh`, `unsw_real.py` | Real lab-home captures with annotated attacks (UNSW IoT attack traces): streamed through `c/featx.c`, nothing stored |
 | `testbed/`, `testbed_eval.py` | Emulated 15-device home in Linux network namespaces with real staged attacks (hydra, nmap, telnet/ssh, a Mirai-style bot with a benign payload); isolated, no route out |
 | `kitsune_mirai.py` | Public Kitsune Mirai capture, scored with the same pipeline |
-| `results/` | Every result file (`res_*.json`), the per-window features of the UNSW and testbed runs (`unsw_feat/`, `testbed_feat/`), and board timings (`edge_bench_c_*.json`, `featx_*.json`, `boards/`; boards are identified by ARM core type only) |
+| `results/` | Every result file (`res_*.json`), the per-window features of the UNSW and testbed runs (`unsw_feat/`, `testbed_feat/` for the loud campaign, `testbed_quiet_feat/` for the quiet one), and board timings (`edge_bench_c_*.json`, `featx_*.json`, `boards/`; boards are identified by ARM core type only) |
 
 ## Reproduce
 ```
@@ -35,6 +35,8 @@ python3 exp_split.py              # device-hub split (NumPy only)
 # label-free detectors on the committed real-traffic features, no download needed:
 python3 unsw_real.py results/unsw_feat annotations
 python3 testbed_eval.py results/testbed_feat -
+TB_FEATDIR=results/testbed_quiet_feat python3 testbed_eval.py results/testbed_quiet_feat - /tmp/res_testbed_quiet.json
+python3 exp_split_testbed.py   # device-hub split on both testbed campaigns
 # GDN baseline (optional, ~1 h per seed):
 #   git clone https://github.com/d-ailin/GDN ../GDN && pip install torch_geometric pytz
 #   for s in 0 1 2 3 4; do OUT=results/parts/res_gdn_$s.json python3 gdn_baseline.py $s & done; wait; python3 gdn_baseline.py merge
@@ -42,6 +44,8 @@ python3 testbed_eval.py results/testbed_feat -
 # Emulated testbed from scratch (root; hydra nmap telnet openssh mosquitto tcpdump and a static busybox with telnetd):
 #   cd testbed && for K in $(seq 1 12); do TB_RUNS=/path/tbruns python3 run_testbed.py $K $K $([ $K = 6 -o $K = 12 ] && echo --benign) & done
 #   python3 testbed_eval.py /path/tbruns ./featx
+#   quiet campaign: same loop with TB_QUIET=1, then
+#   TB_FEATDIR=results/testbed_quiet_feat python3 testbed_eval.py /path/tbquiet ./featx results/res_testbed_quiet.json
 ```
 `c/`: `bash c/build.sh` builds static binaries for 32-bit ARM (hard and soft float), 64-bit ARM and x86-64;
 `python3 c/export_c_data.py --check <check file>` compares their scores with the NumPy implementation.
@@ -51,7 +55,7 @@ python3 testbed_eval.py results/testbed_feat -
 - `results/unsw_feat/`: per-device, per-30-minute-window statistics derived from the UNSW IoT attack traces
   (Hamza et al., ACM SOSR 2019), redistributed under the dataset's MIT-0 licence (see `NOTICE`); the raw captures
   are not included.
-- `results/testbed_feat/`: per-window statistics of our own emulated-testbed captures (no third-party traffic).
+- `results/testbed_feat/`, `results/testbed_quiet_feat/`: per-window statistics of our own emulated-testbed captures (no third-party traffic).
 - The Kitsune Mirai capture is downloaded by `kitsune_mirai.py` from the Kitsune repository.
 
 ## Ethics

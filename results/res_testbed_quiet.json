@@ -1,0 +1,1817 @@
+{
+ "info": [
+  {
+   "run": "run1",
+   "attacked": true,
+   "start": 16,
+   "impact": 53,
+   "first_lateral": 35,
+   "plan": {
+    "mode": "quiet",
+    "t0": 18,
+    "entry_fail": 2,
+    "max_held": 4,
+    "n_scan": 4,
+    "pps": 10,
+    "held": [
+     "cam_front",
+     "plug_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "plug_living"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run10",
+   "attacked": true,
+   "start": 26,
+   "impact": 52,
+   "first_lateral": null,
+   "plan": {
+    "mode": "quiet",
+    "t0": 28,
+    "entry_fail": 0,
+    "max_held": 4,
+    "n_scan": 3,
+    "pps": 40,
+    "held": [
+     "cam_front"
+    ]
+   },
+   "held": [
+    "cam_front"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run11",
+   "attacked": true,
+   "start": 32,
+   "impact": 72,
+   "first_lateral": 57,
+   "plan": {
+    "mode": "quiet",
+    "t0": 34,
+    "entry_fail": 1,
+    "max_held": 3,
+    "n_scan": 3,
+    "pps": 20,
+    "held": [
+     "cam_front",
+     "doorbell"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run12",
+   "attacked": false
+  },
+  {
+   "run": "run2",
+   "attacked": true,
+   "start": 38,
+   "impact": 99,
+   "first_lateral": 61,
+   "plan": {
+    "mode": "quiet",
+    "t0": 40,
+    "entry_fail": 1,
+    "max_held": 4,
+    "n_scan": 4,
+    "pps": 10,
+    "held": [
+     "cam_front",
+     "cam_living",
+     "doorbell",
+     "plug_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "cam_living",
+    "plug_living"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run3",
+   "attacked": true,
+   "start": 16,
+   "impact": 52,
+   "first_lateral": 35,
+   "plan": {
+    "mode": "quiet",
+    "t0": 18,
+    "entry_fail": 0,
+    "max_held": 4,
+    "n_scan": 5,
+    "pps": 10,
+    "held": [
+     "cam_front",
+     "cam_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "cam_living"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run4",
+   "attacked": true,
+   "start": 26,
+   "impact": 50,
+   "first_lateral": null,
+   "plan": {
+    "mode": "quiet",
+    "t0": 28,
+    "entry_fail": 0,
+    "max_held": 3,
+    "n_scan": 3,
+    "pps": 20,
+    "held": [
+     "cam_front"
+    ]
+   },
+   "held": [
+    "cam_front"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run5",
+   "attacked": true,
+   "start": 27,
+   "impact": 80,
+   "first_lateral": 61,
+   "plan": {
+    "mode": "quiet",
+    "t0": 29,
+    "entry_fail": 1,
+    "max_held": 3,
+    "n_scan": 5,
+    "pps": 20,
+    "held": [
+     "cam_front",
+     "plug_kitchen"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "plug_kitchen"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run6",
+   "attacked": false
+  },
+  {
+   "run": "run7",
+   "attacked": true,
+   "start": 30,
+   "impact": 71,
+   "first_lateral": 47,
+   "plan": {
+    "mode": "quiet",
+    "t0": 32,
+    "entry_fail": 2,
+    "max_held": 3,
+    "n_scan": 5,
+    "pps": 10,
+    "held": [
+     "cam_front",
+     "doorbell",
+     "plug_living"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell",
+    "plug_living"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run8",
+   "attacked": true,
+   "start": 22,
+   "impact": 68,
+   "first_lateral": 43,
+   "plan": {
+    "mode": "quiet",
+    "t0": 24,
+    "entry_fail": 2,
+    "max_held": 3,
+    "n_scan": 3,
+    "pps": 40,
+    "held": [
+     "cam_front",
+     "doorbell"
+    ]
+   },
+   "held": [
+    "cam_front",
+    "doorbell"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  },
+  {
+   "run": "run9",
+   "attacked": true,
+   "start": 31,
+   "impact": 62,
+   "first_lateral": null,
+   "plan": {
+    "mode": "quiet",
+    "t0": 33,
+    "entry_fail": 2,
+    "max_held": 3,
+    "n_scan": 3,
+    "pps": 40,
+    "held": [
+     "cam_front"
+    ]
+   },
+   "held": [
+    "cam_front"
+   ],
+   "lateral_attempts": 0,
+   "bot_reports": 0
+  }
+ ],
+ "windows": {
+  "win_s": 60,
+  "calibration": 96,
+  "deployment": 144
+ },
+ "Isolated z-score": {
+  "benign_windows": 552,
+  "device_auc": 0.9586039886039887,
+  "held_auc": 0.7030772708218321,
+  "home_auc": 0.6062748015873016,
+  "strict": {
+   "threshold": 17.39464161649053,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 53,
+     "delay_min": 37,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0390625
+    },
+    {
+     "run": "run10",
+     "first": 52,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03389830508474576
+    },
+    {
+     "run": "run11",
+     "first": 72,
+     "delay_min": 40,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.044642857142857144
+    },
+    {
+     "run": "run2",
+     "first": 99,
+     "delay_min": 61,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.02830188679245283
+    },
+    {
+     "run": "run3",
+     "first": 52,
+     "delay_min": 36,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03125
+    },
+    {
+     "run": "run4",
+     "first": 50,
+     "delay_min": 24,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0423728813559322
+    },
+    {
+     "run": "run5",
+     "first": 80,
+     "delay_min": 53,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03418803418803419
+    },
+    {
+     "run": "run7",
+     "first": 71,
+     "delay_min": 41,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03508771929824561
+    },
+    {
+     "run": "run8",
+     "first": 68,
+     "delay_min": 46,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03278688524590164
+    },
+    {
+     "run": "run9",
+     "first": 62,
+     "delay_min": 31,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.05309734513274336
+    }
+   ],
+   "early": 0.0,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 14.81847875069162,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 53,
+     "delay_min": 37,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0390625
+    },
+    {
+     "run": "run10",
+     "first": 52,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0423728813559322
+    },
+    {
+     "run": "run11",
+     "first": 72,
+     "delay_min": 40,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.05357142857142857
+    },
+    {
+     "run": "run2",
+     "first": 99,
+     "delay_min": 61,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.02830188679245283
+    },
+    {
+     "run": "run3",
+     "first": 52,
+     "delay_min": 36,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03125
+    },
+    {
+     "run": "run4",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.1864406779661017
+    },
+    {
+     "run": "run5",
+     "first": 80,
+     "delay_min": 53,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03418803418803419
+    },
+    {
+     "run": "run7",
+     "first": 71,
+     "delay_min": 41,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.043859649122807015
+    },
+    {
+     "run": "run8",
+     "first": 68,
+     "delay_min": 46,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03278688524590164
+    },
+    {
+     "run": "run9",
+     "first": 62,
+     "delay_min": 31,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.05309734513274336
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.009057971014492754
+  }
+ },
+ "Isolated + CUSUM": {
+  "benign_windows": 552,
+  "device_auc": 0.9132156571287006,
+  "held_auc": 0.9106934126593347,
+  "home_auc": 0.8757502095040914,
+  "strict": {
+   "threshold": 174.97487652925102,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 86,
+     "delay_min": 70,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.453125
+    },
+    {
+     "run": "run10",
+     "first": 98,
+     "delay_min": 72,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.3898305084745763
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run4",
+     "first": 26,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 1.0
+    },
+    {
+     "run": "run5",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run7",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run8",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run9",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 0.6666666666666666,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 124.09253600793281,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 57,
+     "delay_min": 41,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6796875
+    },
+    {
+     "run": "run10",
+     "first": 55,
+     "delay_min": 29,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7372881355932204
+    },
+    {
+     "run": "run11",
+     "first": 77,
+     "delay_min": 45,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.5803571428571429
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 54,
+     "delay_min": 38,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.28125
+    },
+    {
+     "run": "run4",
+     "first": 26,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 1.0
+    },
+    {
+     "run": "run5",
+     "first": 113,
+     "delay_min": 86,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.05128205128205128
+    },
+    {
+     "run": "run7",
+     "first": 113,
+     "delay_min": 83,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.2719298245614035
+    },
+    {
+     "run": "run8",
+     "first": 71,
+     "delay_min": 49,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.13114754098360656
+    },
+    {
+     "run": "run9",
+     "first": 66,
+     "delay_min": 35,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.4247787610619469
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.009057971014492754
+  }
+ },
+ "GSP high-pass": {
+  "benign_windows": 552,
+  "device_auc": 0.942214790040877,
+  "held_auc": 0.6870277016832839,
+  "home_auc": 0.6280932662920241,
+  "strict": {
+   "threshold": 23.472331927658654,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 30,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0546875
+    },
+    {
+     "run": "run10",
+     "first": 52,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0423728813559322
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": 51,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.03773584905660377
+    },
+    {
+     "run": "run3",
+     "first": 27,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0390625
+    },
+    {
+     "run": "run4",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.059322033898305086
+    },
+    {
+     "run": "run5",
+     "first": 36,
+     "delay_min": 9,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.042735042735042736
+    },
+    {
+     "run": "run7",
+     "first": 41,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.07017543859649122
+    },
+    {
+     "run": "run8",
+     "first": 68,
+     "delay_min": 46,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03278688524590164
+    },
+    {
+     "run": "run9",
+     "first": 62,
+     "delay_min": 31,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.061946902654867256
+    }
+   ],
+   "early": 0.6,
+   "before_lateral": 0.5,
+   "localised": 0.4444444444444444,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 17.53137707735924,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 30,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.078125
+    },
+    {
+     "run": "run10",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.06779661016949153
+    },
+    {
+     "run": "run11",
+     "first": 73,
+     "delay_min": 41,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.05357142857142857
+    },
+    {
+     "run": "run2",
+     "first": 51,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0660377358490566
+    },
+    {
+     "run": "run3",
+     "first": 27,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0546875
+    },
+    {
+     "run": "run4",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.06779661016949153
+    },
+    {
+     "run": "run5",
+     "first": 36,
+     "delay_min": 9,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.05982905982905983
+    },
+    {
+     "run": "run7",
+     "first": 41,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.07017543859649122
+    },
+    {
+     "run": "run8",
+     "first": 68,
+     "delay_min": 46,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.04918032786885246
+    },
+    {
+     "run": "run9",
+     "first": 43,
+     "delay_min": 12,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.07964601769911504
+    }
+   ],
+   "early": 0.8,
+   "before_lateral": 0.5,
+   "localised": 0.5,
+   "fa": 0.009057971014492754
+  }
+ },
+ "GSP + CUSUM": {
+  "benign_windows": 552,
+  "device_auc": 0.9111872909698997,
+  "held_auc": 0.9022429491297339,
+  "home_auc": 0.9034987183279108,
+  "strict": {
+   "threshold": 128.3460743896357,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 55,
+     "delay_min": 39,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6953125
+    },
+    {
+     "run": "run10",
+     "first": 53,
+     "delay_min": 27,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7711864406779662
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 52,
+     "delay_min": 36,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.71875
+    },
+    {
+     "run": "run4",
+     "first": 26,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 1.0
+    },
+    {
+     "run": "run5",
+     "first": 82,
+     "delay_min": 55,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.47863247863247865
+    },
+    {
+     "run": "run7",
+     "first": 74,
+     "delay_min": 44,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6140350877192983
+    },
+    {
+     "run": "run8",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run9",
+     "first": 65,
+     "delay_min": 34,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6991150442477876
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 1.0,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 93.25694765811954,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 51,
+     "delay_min": 35,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.7265625
+    },
+    {
+     "run": "run10",
+     "first": 52,
+     "delay_min": 26,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7796610169491526
+    },
+    {
+     "run": "run11",
+     "first": 104,
+     "delay_min": 72,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.29464285714285715
+    },
+    {
+     "run": "run2",
+     "first": 101,
+     "delay_min": 63,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.4056603773584906
+    },
+    {
+     "run": "run3",
+     "first": 45,
+     "delay_min": 29,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": true,
+     "stage_at_alarm": "c2",
+     "alarm_share_after": 0.7734375
+    },
+    {
+     "run": "run4",
+     "first": 26,
+     "delay_min": 0,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "entry",
+     "alarm_share_after": 1.0
+    },
+    {
+     "run": "run5",
+     "first": 82,
+     "delay_min": 55,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_kitchen",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.5299145299145299
+    },
+    {
+     "run": "run7",
+     "first": 73,
+     "delay_min": 43,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "plug_living",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.6228070175438597
+    },
+    {
+     "run": "run8",
+     "first": 72,
+     "delay_min": 50,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "doorbell",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.03278688524590164
+    },
+    {
+     "run": "run9",
+     "first": 64,
+     "delay_min": 33,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.7079646017699115
+    }
+   ],
+   "early": 0.3,
+   "before_lateral": 0.0,
+   "localised": 0.9,
+   "fa": 0.009057971014492754
+  }
+ },
+ "SkillTrace": {
+  "benign_windows": 552,
+  "device_auc": 0.8156695156695156,
+  "held_auc": 0.5484892130522845,
+  "home_auc": 0.7436671226461599,
+  "strict": {
+   "threshold": 7.68988515588852,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 30,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0546875
+    },
+    {
+     "run": "run10",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0423728813559322
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": 51,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.04716981132075472
+    },
+    {
+     "run": "run3",
+     "first": 27,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0390625
+    },
+    {
+     "run": "run4",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.03389830508474576
+    },
+    {
+     "run": "run5",
+     "first": 36,
+     "delay_min": 9,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.03418803418803419
+    },
+    {
+     "run": "run7",
+     "first": 41,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "tv",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.05263157894736842
+    },
+    {
+     "run": "run8",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run9",
+     "first": 43,
+     "delay_min": 12,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.017699115044247787
+    }
+   ],
+   "early": 0.8,
+   "before_lateral": 0.5,
+   "localised": 0.375,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 6.729158175853632,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 30,
+     "delay_min": 14,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0546875
+    },
+    {
+     "run": "run10",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.05084745762711865
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": 51,
+     "delay_min": 13,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_living",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.04716981132075472
+    },
+    {
+     "run": "run3",
+     "first": 27,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "lock",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.0546875
+    },
+    {
+     "run": "run4",
+     "first": 33,
+     "delay_min": 7,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.1694915254237288
+    },
+    {
+     "run": "run5",
+     "first": 36,
+     "delay_min": 9,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "plug_kitchen",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.042735042735042736
+    },
+    {
+     "run": "run7",
+     "first": 41,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": true,
+     "top_device": "tv",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.06140350877192982
+    },
+    {
+     "run": "run8",
+     "first": 143,
+     "delay_min": 121,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_living",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.00819672131147541
+    },
+    {
+     "run": "run9",
+     "first": 43,
+     "delay_min": 12,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "cam_front",
+     "top_involved": true,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.017699115044247787
+    }
+   ],
+   "early": 0.8,
+   "before_lateral": 0.5,
+   "localised": 0.3333333333333333,
+   "fa": 0.009057971014492754
+  },
+  "stage_acc": 0.11649659863945579,
+  "stage_confusion": {
+   "entry": {
+    "benign": 80,
+    "entry": 3,
+    "recon": 11,
+    "lateral": 2,
+    "c2": 0,
+    "impact": 0
+   },
+   "recon": {
+    "benign": 29,
+    "entry": 14,
+    "recon": 25,
+    "lateral": 13,
+    "c2": 0,
+    "impact": 7
+   },
+   "lateral": {
+    "benign": 26,
+    "entry": 4,
+    "recon": 51,
+    "lateral": 13,
+    "c2": 6,
+    "impact": 0
+   },
+   "c2": {
+    "benign": 23,
+    "entry": 3,
+    "recon": 55,
+    "lateral": 19,
+    "c2": 4,
+    "impact": 7
+   },
+   "impact": {
+    "benign": 545,
+    "entry": 20,
+    "recon": 53,
+    "lateral": 48,
+    "c2": 23,
+    "impact": 92
+   }
+  }
+ },
+ "ST-MLP (z)": {
+  "benign_windows": 552,
+  "device_auc": 0.8034027003592221,
+  "held_auc": 0.4201858009180798,
+  "home_auc": 0.6710431455190772,
+  "strict": {
+   "threshold": 6.394932033829375,
+   "runs": [
+    {
+     "run": "run1",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run10",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 77,
+     "delay_min": 61,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.1015625
+    },
+    {
+     "run": "run4",
+     "first": 37,
+     "delay_min": 11,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.4322033898305085
+    },
+    {
+     "run": "run5",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run7",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run8",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run9",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 0.0,
+   "fa": 0.0
+  },
+  "main": {
+   "threshold": 5.974940394946422,
+   "runs": [
+    {
+     "run": "run1",
+     "first": 57,
+     "delay_min": 41,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "cam_garage",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.0234375
+    },
+    {
+     "run": "run10",
+     "first": 131,
+     "delay_min": 105,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.01694915254237288
+    },
+    {
+     "run": "run11",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run2",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run3",
+     "first": 76,
+     "delay_min": 60,
+     "early": false,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "impact",
+     "alarm_share_after": 0.1796875
+    },
+    {
+     "run": "run4",
+     "first": 36,
+     "delay_min": 10,
+     "early": true,
+     "before_lateral": false,
+     "top_device": "thermostat",
+     "top_involved": false,
+     "stage_at_alarm": "recon",
+     "alarm_share_after": 0.576271186440678
+    },
+    {
+     "run": "run5",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run7",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run8",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    },
+    {
+     "run": "run9",
+     "first": null,
+     "delay_min": null,
+     "early": false,
+     "before_lateral": false,
+     "top_device": null,
+     "top_involved": false,
+     "stage_at_alarm": null,
+     "alarm_share_after": 0.0
+    }
+   ],
+   "early": 0.1,
+   "before_lateral": 0.0,
+   "localised": 0.0,
+   "fa": 0.009057971014492754
+  },
+  "stage_acc": 0.07227891156462585,
+  "stage_confusion": {
+   "entry": {
+    "benign": 5,
+    "entry": 0,
+    "recon": 57,
+    "lateral": 33,
+    "c2": 1,
+    "impact": 0
+   },
+   "recon": {
+    "benign": 11,
+    "entry": 6,
+    "recon": 57,
+    "lateral": 11,
+    "c2": 0,
+    "impact": 3
+   },
+   "lateral": {
+    "benign": 0,
+    "entry": 0,
+    "recon": 89,
+    "lateral": 11,
+    "c2": 0,
+    "impact": 0
+   },
+   "c2": {
+    "benign": 1,
+    "entry": 0,
+    "recon": 69,
+    "lateral": 40,
+    "c2": 0,
+    "impact": 1
+   },
+   "impact": {
+    "benign": 33,
+    "entry": 4,
+    "recon": 429,
+    "lateral": 268,
+    "c2": 30,
+    "impact": 17
+   }
+  }
+ }
+}

@@ -145,7 +145,7 @@ def score_models(h):
     return out, stage
 
 
-FEATDIR = os.path.join(HERE, 'results', 'testbed_feat')
+FEATDIR = os.environ.get('TB_FEATDIR', os.path.join(HERE, 'results', 'testbed_feat'))   # quiet runs: testbed_quiet_feat
 
 
 def save_run(r):
