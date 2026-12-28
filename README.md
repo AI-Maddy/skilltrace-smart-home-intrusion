@@ -18,6 +18,7 @@ traffic telemetry as graph signals. Detection is split by tier:
 | `detect.py`, `metrics.py`, `unsup.py` | Detectors (isolated z-score, GSP high-pass, CUSUM versions, GNNs), metrics, label-free learned baselines |
 | `run_all.py`, `exp_review.py`, `exp_extra.py`, `analysis*.py`, `spectrum.py` | Simulation experiments: main condition and shifts, robustness tests, sensitivity, graph spectrum |
 | `exp_split.py` | Device-hub split under hub outages and lost device reports, uplink, hub scaling (NumPy only, about 2 min) |
+| `exp_adaptive.py`, `tools/adaptive_long_horizon_select.py` | Adaptive adversaries that know the defence (room cover, waiting for benign events, low and slow) against the fixed detectors, and the selection of the long-horizon detector on separate homes (NumPy only, about 5 min) |
 | `gdn_baseline.py` | GDN baseline from the original authors' code (cloned separately, see below) |
 | `np_infer.py`, `export_weights.py`, `stnet_weights.npz`, `stmlp_weights.npz` | NumPy streaming inference and the exported seed-0 weights (SkillTrace and per-device ST-MLP) |
 | `edge_bench.py` | Per-window cost of each part on one CPU thread |
@@ -32,6 +33,7 @@ traffic telemetry as graph signals. Detection is split by tier:
 pip install -r requirements.txt
 bash jobs.sh                      # all simulation experiments, 4 single-thread jobs at a time (~2.5 h), then merges results
 python3 exp_split.py              # device-hub split (NumPy only)
+python3 exp_adaptive.py           # adaptive adversaries (NumPy only, ~5 min)
 # label-free detectors on the committed real-traffic features, no download needed:
 python3 unsw_real.py results/unsw_feat annotations
 python3 testbed_eval.py results/testbed_feat -

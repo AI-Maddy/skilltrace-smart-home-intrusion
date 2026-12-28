@@ -1,0 +1,448 @@
+{
+ "T": 480,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "homes_per_seed": 120,
+ "fpr": 0.001,
+ "strategies": {
+  "control": {
+   "intrusions": 471,
+   "reach_impact": 1.0,
+   "n_impact": 471,
+   "windows_to_impact_median": 44.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.08067940552016985,
+     "lateral": 0.05307855626326964,
+     "detected": 0.9957537154989384
+    },
+    "Isolated + CUSUM": {
+     "early": 0.22505307855626328,
+     "lateral": 0.17197452229299362,
+     "detected": 1.0
+    },
+    "GSP high-pass": {
+     "early": 0.37791932059447986,
+     "lateral": 0.346072186836518,
+     "detected": 1.0
+    },
+    "GSP + CUSUM": {
+     "early": 0.6751592356687898,
+     "lateral": 0.6305732484076433,
+     "detected": 1.0
+    },
+    "ST-MLP (z)": {
+     "early": 0.8131634819532909,
+     "lateral": 0.692144373673036,
+     "detected": 1.0
+    },
+    "SkillTrace": {
+     "early": 0.9851380042462845,
+     "lateral": 0.9426751592356688,
+     "detected": 1.0
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.9830148619957537,
+     "lateral": 0.9320594479830149,
+     "detected": 1.0
+    },
+    "split supervised": {
+     "early": 0.9808917197452229,
+     "lateral": 0.9320594479830149,
+     "detected": 1.0
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.6709129511677282,
+     "lateral": 0.6199575371549894,
+     "detected": 1.0
+    },
+    "Isolated long-horizon": {
+     "early": 0.13800424628450106,
+     "lateral": 0.08280254777070063,
+     "detected": 0.9511677282377919
+    },
+    "GSP long-horizon": {
+     "early": 0.6687898089171974,
+     "lateral": 0.5902335456475584,
+     "detected": 1.0
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.9830148619957537,
+     "lateral": 0.9299363057324841,
+     "detected": 1.0
+    }
+   }
+  },
+  "cover": {
+   "intrusions": 471,
+   "reach_impact": 1.0,
+   "n_impact": 471,
+   "windows_to_impact_median": 44.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.2653927813163482,
+     "lateral": 0.17197452229299362,
+     "detected": 0.9978768577494692
+    },
+    "Isolated + CUSUM": {
+     "early": 0.6178343949044586,
+     "lateral": 0.4012738853503185,
+     "detected": 1.0
+    },
+    "GSP high-pass": {
+     "early": 0.11889596602972399,
+     "lateral": 0.0870488322717622,
+     "detected": 1.0
+    },
+    "GSP + CUSUM": {
+     "early": 0.34182590233545646,
+     "lateral": 0.2356687898089172,
+     "detected": 1.0
+    },
+    "ST-MLP (z)": {
+     "early": 0.9851380042462845,
+     "lateral": 0.8343949044585988,
+     "detected": 1.0
+    },
+    "SkillTrace": {
+     "early": 0.9299363057324841,
+     "lateral": 0.6284501061571125,
+     "detected": 1.0
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.9129511677282378,
+     "lateral": 0.6050955414012739,
+     "detected": 1.0
+    },
+    "split supervised": {
+     "early": 0.9851380042462845,
+     "lateral": 0.8110403397027601,
+     "detected": 1.0
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.5923566878980892,
+     "lateral": 0.38004246284501064,
+     "detected": 1.0
+    },
+    "Isolated long-horizon": {
+     "early": 0.5031847133757962,
+     "lateral": 0.2653927813163482,
+     "detected": 0.9851380042462845
+    },
+    "GSP long-horizon": {
+     "early": 0.47983014861995754,
+     "lateral": 0.28662420382165604,
+     "detected": 1.0
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.9129511677282378,
+     "lateral": 0.6008492569002123,
+     "detected": 1.0
+    }
+   }
+  },
+  "wait": {
+   "intrusions": 471,
+   "reach_impact": 0.416135881104034,
+   "n_impact": 196,
+   "windows_to_impact_median": 249.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.21428571428571427,
+     "lateral": 0.14814814814814814,
+     "detected": 0.5690021231422505
+    },
+    "Isolated + CUSUM": {
+     "early": 0.07142857142857142,
+     "lateral": 0.037037037037037035,
+     "detected": 0.4692144373673036
+    },
+    "GSP high-pass": {
+     "early": 0.27040816326530615,
+     "lateral": 0.21652421652421652,
+     "detected": 0.6220806794055201
+    },
+    "GSP + CUSUM": {
+     "early": 0.08163265306122448,
+     "lateral": 0.05413105413105413,
+     "detected": 0.47983014861995754
+    },
+    "ST-MLP (z)": {
+     "early": 0.05612244897959184,
+     "lateral": 0.06267806267806268,
+     "detected": 0.4140127388535032
+    },
+    "SkillTrace": {
+     "early": 0.22959183673469388,
+     "lateral": 0.27350427350427353,
+     "detected": 0.6751592356687898
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.2193877551020408,
+     "lateral": 0.2564102564102564,
+     "detected": 0.6645435244161358
+    },
+    "split supervised": {
+     "early": 0.20408163265306123,
+     "lateral": 0.2621082621082621,
+     "detected": 0.6518046709129511
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.09183673469387756,
+     "lateral": 0.05698005698005698,
+     "detected": 0.4883227176220807
+    },
+    "Isolated long-horizon": {
+     "early": 0.015306122448979591,
+     "lateral": 0.002849002849002849,
+     "detected": 0.39065817409766457
+    },
+    "GSP long-horizon": {
+     "early": 0.03571428571428571,
+     "lateral": 0.03133903133903134,
+     "detected": 0.4607218683651805
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.1989795918367347,
+     "lateral": 0.2564102564102564,
+     "detected": 0.6539278131634819
+    }
+   }
+  },
+  "slow-0.5": {
+   "intrusions": 471,
+   "reach_impact": 1.0,
+   "n_impact": 471,
+   "windows_to_impact_median": 88.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.07643312101910828,
+     "lateral": 0.040339702760084924,
+     "detected": 0.9936305732484076
+    },
+    "Isolated + CUSUM": {
+     "early": 0.03821656050955414,
+     "lateral": 0.027600849256900213,
+     "detected": 1.0
+    },
+    "GSP high-pass": {
+     "early": 0.0870488322717622,
+     "lateral": 0.04883227176220807,
+     "detected": 1.0
+    },
+    "GSP + CUSUM": {
+     "early": 0.18471337579617833,
+     "lateral": 0.16560509554140126,
+     "detected": 1.0
+    },
+    "ST-MLP (z)": {
+     "early": 0.3885350318471338,
+     "lateral": 0.29936305732484075,
+     "detected": 0.9363057324840764
+    },
+    "SkillTrace": {
+     "early": 0.7515923566878981,
+     "lateral": 0.7070063694267515,
+     "detected": 1.0
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.7409766454352441,
+     "lateral": 0.692144373673036,
+     "detected": 1.0
+    },
+    "split supervised": {
+     "early": 0.7494692144373672,
+     "lateral": 0.6963906581740976,
+     "detected": 0.9978768577494692
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.17197452229299362,
+     "lateral": 0.14437367303609341,
+     "detected": 1.0
+    },
+    "Isolated long-horizon": {
+     "early": 0.012738853503184714,
+     "lateral": 0.006369426751592357,
+     "detected": 0.9044585987261147
+    },
+    "GSP long-horizon": {
+     "early": 0.32696390658174096,
+     "lateral": 0.3036093418259023,
+     "detected": 1.0
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.7388535031847133,
+     "lateral": 0.6942675159235668,
+     "detected": 1.0
+    }
+   }
+  },
+  "slow-0.25": {
+   "intrusions": 471,
+   "reach_impact": 0.9447983014861996,
+   "n_impact": 445,
+   "windows_to_impact_median": 158.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.12808988764044943,
+     "lateral": 0.08917197452229299,
+     "detected": 0.9490445859872612
+    },
+    "Isolated + CUSUM": {
+     "early": 0.04269662921348315,
+     "lateral": 0.029723991507430998,
+     "detected": 0.940552016985138
+    },
+    "GSP high-pass": {
+     "early": 0.1258426966292135,
+     "lateral": 0.08067940552016985,
+     "detected": 0.9554140127388535
+    },
+    "GSP + CUSUM": {
+     "early": 0.051685393258426963,
+     "lateral": 0.040339702760084924,
+     "detected": 0.9469214437367304
+    },
+    "ST-MLP (z)": {
+     "early": 0.0696629213483146,
+     "lateral": 0.07006369426751592,
+     "detected": 0.7494692144373672
+    },
+    "SkillTrace": {
+     "early": 0.18651685393258427,
+     "lateral": 0.18046709129511676,
+     "detected": 0.9447983014861996
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.1662921348314607,
+     "lateral": 0.15498938428874734,
+     "detected": 0.9596602972399151
+    },
+    "split supervised": {
+     "early": 0.1797752808988764,
+     "lateral": 0.1740976645435244,
+     "detected": 0.9532908704883227
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.06292134831460675,
+     "lateral": 0.044585987261146494,
+     "detected": 0.9469214437367304
+    },
+    "Isolated long-horizon": {
+     "early": 0.0044943820224719105,
+     "lateral": 0.0021231422505307855,
+     "detected": 0.8280254777070064
+    },
+    "GSP long-horizon": {
+     "early": 0.020224719101123594,
+     "lateral": 0.01910828025477707,
+     "detected": 0.9320594479830149
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.15056179775280898,
+     "lateral": 0.14225053078556263,
+     "detected": 0.9532908704883227
+    }
+   }
+  },
+  "combined": {
+   "intrusions": 471,
+   "reach_impact": 0.09129511677282377,
+   "n_impact": 43,
+   "windows_to_impact_median": 330.0,
+   "detectors": {
+    "Isolated z": {
+     "early": 0.2558139534883721,
+     "lateral": 0.24056603773584906,
+     "detected": 0.35456475583864117
+    },
+    "Isolated + CUSUM": {
+     "early": 0.09302325581395349,
+     "lateral": 0.10377358490566038,
+     "detected": 0.18895966029723993
+    },
+    "GSP high-pass": {
+     "early": 0.3953488372093023,
+     "lateral": 0.2169811320754717,
+     "detected": 0.3205944798301486
+    },
+    "GSP + CUSUM": {
+     "early": 0.11627906976744186,
+     "lateral": 0.06132075471698113,
+     "detected": 0.16985138004246284
+    },
+    "ST-MLP (z)": {
+     "early": 0.06976744186046512,
+     "lateral": 0.05188679245283019,
+     "detected": 0.14861995753715498
+    },
+    "SkillTrace": {
+     "early": 0.11627906976744186,
+     "lateral": 0.07075471698113207,
+     "detected": 0.17834394904458598
+    },
+    "SkillTrace OR GSP + CUSUM": {
+     "early": 0.20930232558139536,
+     "lateral": 0.07075471698113207,
+     "detected": 0.18259023354564755
+    },
+    "split supervised": {
+     "early": 0.11627906976744186,
+     "lateral": 0.07547169811320754,
+     "detected": 0.18046709129511676
+    },
+    "Isolated + CUSUM OR GSP + CUSUM": {
+     "early": 0.13953488372093023,
+     "lateral": 0.09905660377358491,
+     "detected": 0.1932059447983015
+    },
+    "Isolated long-horizon": {
+     "early": 0.0,
+     "lateral": 0.02358490566037736,
+     "detected": 0.09129511677282377
+    },
+    "GSP long-horizon": {
+     "early": 0.046511627906976744,
+     "lateral": 0.02358490566037736,
+     "detected": 0.11677282377919321
+    },
+    "GSP long-horizon OR SkillTrace": {
+     "early": 0.13953488372093023,
+     "lateral": 0.05188679245283019,
+     "detected": 0.15711252653927812
+    }
+   }
+  }
+ },
+ "long_horizon_selection": {
+  "control": {
+   "w4 cusum": 0.802,
+   "w12 cusum": 0.736,
+   "w24 cusum": 0.363,
+   "w4 plain": 0.352,
+   "w12 plain": 0.495,
+   "GSP + CUSUM": 0.78
+  },
+  "slow-0.5": {
+   "w4 cusum": 0.495,
+   "w12 cusum": 0.407,
+   "w24 cusum": 0.154,
+   "w4 plain": 0.033,
+   "w12 plain": 0.0,
+   "GSP + CUSUM": 0.176
+  },
+  "slow-0.25": {
+   "w4 cusum": 0.103,
+   "w12 cusum": 0.149,
+   "w24 cusum": 0.046,
+   "w4 plain": 0.103,
+   "w12 plain": 0.0,
+   "GSP + CUSUM": 0.069
+  }
+ }
+}
